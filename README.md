@@ -4,7 +4,7 @@
 
 ### 一本与你共同进化的个性化课本
 
-[English](./README.md) | **简体中文**
+[English](./README_EN.md) | **简体中文**
 
 </div>
 
