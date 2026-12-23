@@ -1,3 +1,17 @@
-# Numerical-Intuition
-An Agent for learning numerical analysis with emergence
-Numerical intuition is an agent which can help individual to gather the core idea of numerical analysis, by the guidiance of Numercial-Intuition, an Individual could read and understand the materials designed by their own thinking method, instead of a standard tutorial or settled learning section.
+<div align="center">
+
+# Numerical Intuition · 数值直觉
+
+### 一本与你共同进化的个性化课本
+
+[English](./README.md) | **简体中文**
+
+</div>
+
+---
+
+## 项目简介
+
+数值直觉是一个以学习者自身思维方式为基础，为每个人定制数值分析课本的智能体。它重新组织底层数学思想，构建直观、相互关联的知识体系，并随着学习者认知的发展动态调整学习路径。
+
+其核心理念是**学习者与智能体的相互涌现**。智能体引导学习者发现知识之间新的联系，学习者产生的新理解又反过来重塑智能体的教学方式。双方在持续交互中共同进化。
