@@ -1,10 +1,10 @@
 <div align="center">
 
-# Numerical Intuition · 数值直觉
+# 数值直觉
 
 ### 一本与你共同进化的个性化课本
 
-[English](./README_EN.md) | **简体中文**
+ **简体中文**|[English](./README_EN.md) 
 
 </div>
 
