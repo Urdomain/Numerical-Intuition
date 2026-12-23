@@ -4,7 +4,7 @@
 
 ### A Personalized Textbook That Evolves with You
 
-**English** | [简体中文](./README.md)
+ [简体中文](./README.md)|**English** 
 
 </div>
 
